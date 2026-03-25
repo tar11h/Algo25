@@ -1,0 +1,1 @@
+This repository contains a collection of fundamental and advanced graph algorithms implemented as part of my coursework at MIPT. The focus is on performance, modern C++ standards, and clear architectural patterns.
