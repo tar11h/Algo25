@@ -40,7 +40,7 @@ struct DSU {
             std::swap(vtx, utx);
         }
         parent[utx] = vtx;
-        if(rank[vtx] = rank[utx]) {
+        if(rank[vtx] == rank[utx]) {
             ++rank[vtx];
         }
         return true;
